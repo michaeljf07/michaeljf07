@@ -13,7 +13,7 @@ Passionate software engineer with expertise in full-stack web development. I stu
 - [Logstreamer](https://github.com/michaeljf07/logstreamer) - Consolidate all of your terminal, docker, and supabase logs into one terminal window using this CLI tool built in Go
 - [Sublet Center](https://github.com/michaeljf07/sublet-centre) - A modern website built for students at the University of Waterloo to find and list sublets
 - [Mock API](https://github.com/michaeljf07/Mock-API) - Dynamically generate a local Express server to GET, POST, etc. mock api data
-- [Personal Website](https://github.com/michaeljf07/personal-website3.0) - My portfolio. Check it out to learn more about me!
+- [Portfolio Website](https://github.com/michaeljf07/portfolio-website) - My portfolio. Check it out to learn more about me!
 - [Forex Predictor](https://github.com/michaeljf07/forex-predictor) - An amateur project to learn more about finance and machine learning by predicting forex price movements
 
 🤝 **Connect With Me**
