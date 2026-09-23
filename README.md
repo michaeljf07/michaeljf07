@@ -1,17 +1,16 @@
 # Michael Ferreira
-### Software Engineer, Aspiring Open Source Contributor
+### Software Engineer
 
 Passionate software engineer with expertise in full-stack web development. I study Computer Science at the University of Waterloo and Business Administration at Wilfrid Laurier University. I'm currently working at Cache and Temerity Analytics as a Software Engineering Intern, and always open to new opportunities!
 
 🛠️ **Tech Stack**
 - Advanced: `React` `TypeScript` `Node.js` `Nextjs` `Python` `Web Development` `Git` `JavaScript`
-- Intermediate: `Docker` `PostgreSQL` `SQL` `Django` `C` `Swift` `Mobile Development` `Databases` `Angular`
+- Intermediate: `Docker` `PostgreSQL` `SQL` `Django` `C` `C++` `Swift` `Mobile Development` `Databases` `Angular`
 - Beginner: `Go`
 
 🔭 **Featured Projects**
 - [Mimi](https://github.com/michaeljf07/mimi) - Local English <-> Japanese text and audio translations for MacOS. I built this without knowing Japanese so proceed with caution!
 - [Logstreamer](https://github.com/michaeljf07/logstreamer) - Consolidate all of your terminal, docker, and supabase logs into one terminal window using this CLI tool built in Go
-- [Sublet Center](https://github.com/michaeljf07/sublet-centre) - A modern website built for students at the University of Waterloo to find and list sublets
 - [Mock API](https://github.com/michaeljf07/Mock-API) - Dynamically generate a local Express server to GET, POST, etc. mock api data
 - [Portfolio Website](https://github.com/michaeljf07/portfolio-website) - My portfolio. Check it out to learn more about me!
 - [Forex Predictor](https://github.com/michaeljf07/forex-predictor) - An amateur project to learn more about finance and machine learning by predicting forex price movements
