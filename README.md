@@ -1,7 +1,7 @@
 # Michael Ferreira
 ### Software Engineer
 
-Passionate software engineer with expertise in full-stack web development. I study Computer Science at the University of Waterloo and Business Administration at Wilfrid Laurier University. I'm currently working at Cache and Temerity Analytics as a Software Engineering Intern, and always open to new opportunities!
+I'm a software engineer with expertise in full-stack web development. I study Computer Science at the University of Waterloo and Business Administration at Wilfrid Laurier University. I'm currently working as a Forward Deployed Engineer Intern at Capco in Toronto. Reach out if you want to connect!
 
 🛠️ **Tech Stack**
 - Advanced: `React` `TypeScript` `Node.js` `Nextjs` `Python` `Web Development` `Git` `JavaScript`
@@ -18,7 +18,7 @@ Passionate software engineer with expertise in full-stack web development. I stu
 🤝 **Connect With Me**
 - [GitHub](https://github.com/michaeljf07)
 - [LinkedIn](https://linkedin.com/in/michael-j-ferreira)
-- [Twitter](https://x.com/michaeljfer)
+- [X](https://x.com/michaeljfer)
 - [Website](https://michaelferreira.me)
 - [Email](mailto:michaeljf.2007@gmail.com)
 
